@@ -1,4 +1,3 @@
-
 package org.delcom.helpers
 
 fun parseMessageToMap(rawMessage: String): Map<String, List<String>> {
